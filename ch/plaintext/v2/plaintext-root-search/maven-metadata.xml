@@ -3,10 +3,11 @@
   <groupId>ch.plaintext.v2</groupId>
   <artifactId>plaintext-root-search</artifactId>
   <versioning>
-    <release>3.120.0</release>
+    <release>3.121.0</release>
     <versions>
       <version>3.120.0</version>
+      <version>3.121.0</version>
     </versions>
-    <lastUpdated>20261203235935</lastUpdated>
+    <lastUpdated>20261204013041</lastUpdated>
   </versioning>
 </metadata>
