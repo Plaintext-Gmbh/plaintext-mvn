@@ -3,7 +3,7 @@
   <groupId>ch.plaintext.v2</groupId>
   <artifactId>plaintext-root-menu</artifactId>
   <versioning>
-    <release>3.143.0</release>
+    <release>3.144.0</release>
     <versions>
       <version>2.820.3</version>
       <version>2.821.1</version>
@@ -142,7 +142,8 @@
       <version>3.141.0</version>
       <version>3.142.0</version>
       <version>3.143.0</version>
+      <version>3.144.0</version>
     </versions>
-    <lastUpdated>20261206193515</lastUpdated>
+    <lastUpdated>20261207075844</lastUpdated>
   </versioning>
 </metadata>
