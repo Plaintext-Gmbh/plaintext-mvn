@@ -3,7 +3,7 @@
   <groupId>ch.plaintext</groupId>
   <artifactId>plaintext-root-parent</artifactId>
   <versioning>
-    <release>3.152.0</release>
+    <release>3.153.0</release>
     <versions>
       <version>1.495.0</version>
       <version>1.497.0</version>
@@ -260,7 +260,8 @@
       <version>3.150.0</version>
       <version>3.151.0</version>
       <version>3.152.0</version>
+      <version>3.153.0</version>
     </versions>
-    <lastUpdated>20261207210820</lastUpdated>
+    <lastUpdated>20261210124533</lastUpdated>
   </versioning>
 </metadata>
