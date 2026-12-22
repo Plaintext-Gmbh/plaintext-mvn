@@ -3,7 +3,7 @@
   <groupId>ch.plaintext</groupId>
   <artifactId>plaintext-root-testsupport</artifactId>
   <versioning>
-    <release>3.171.0</release>
+    <release>3.172.0</release>
     <versions>
       <version>1.720.0</version>
       <version>1.721.0</version>
@@ -131,7 +131,8 @@
       <version>3.169.0</version>
       <version>3.170.0</version>
       <version>3.171.0</version>
+      <version>3.172.0</version>
     </versions>
-    <lastUpdated>20261222035239</lastUpdated>
+    <lastUpdated>20261222044724</lastUpdated>
   </versioning>
 </metadata>

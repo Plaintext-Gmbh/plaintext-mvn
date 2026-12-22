@@ -3,7 +3,7 @@
   <groupId>ch.plaintext</groupId>
   <artifactId>plaintext-admin-loeschung</artifactId>
   <versioning>
-    <release>3.171.0</release>
+    <release>3.172.0</release>
     <versions>
       <version>3.144.0</version>
       <version>3.145.0</version>
@@ -33,7 +33,8 @@
       <version>3.169.0</version>
       <version>3.170.0</version>
       <version>3.171.0</version>
+      <version>3.172.0</version>
     </versions>
-    <lastUpdated>20261222035124</lastUpdated>
+    <lastUpdated>20261222044506</lastUpdated>
   </versioning>
 </metadata>
