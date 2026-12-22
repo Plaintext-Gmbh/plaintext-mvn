@@ -3,7 +3,7 @@
   <groupId>ch.plaintext</groupId>
   <artifactId>plaintext-root-files</artifactId>
   <versioning>
-    <release>3.170.0</release>
+    <release>3.171.0</release>
     <versions>
       <version>1.787.0</version>
       <version>1.791.0</version>
@@ -64,7 +64,8 @@
       <version>3.168.0</version>
       <version>3.169.0</version>
       <version>3.170.0</version>
+      <version>3.171.0</version>
     </versions>
-    <lastUpdated>20261222031226</lastUpdated>
+    <lastUpdated>20261222035151</lastUpdated>
   </versioning>
 </metadata>
