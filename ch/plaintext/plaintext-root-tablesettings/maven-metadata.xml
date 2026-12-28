@@ -3,7 +3,7 @@
   <groupId>ch.plaintext</groupId>
   <artifactId>plaintext-root-tablesettings</artifactId>
   <versioning>
-    <release>3.226.0</release>
+    <release>3.227.0</release>
     <versions>
       <version>3.144.0</version>
       <version>3.145.0</version>
@@ -52,7 +52,8 @@
       <version>3.224.0</version>
       <version>3.225.0</version>
       <version>3.226.0</version>
+      <version>3.227.0</version>
     </versions>
-    <lastUpdated>20261228034359</lastUpdated>
+    <lastUpdated>20261228192306</lastUpdated>
   </versioning>
 </metadata>
