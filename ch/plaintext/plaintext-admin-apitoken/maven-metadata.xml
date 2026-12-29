@@ -3,7 +3,7 @@
   <groupId>ch.plaintext</groupId>
   <artifactId>plaintext-admin-apitoken</artifactId>
   <versioning>
-    <release>3.230.0</release>
+    <release>3.231.0</release>
     <versions>
       <version>1.495.0</version>
       <version>1.497.0</version>
@@ -302,7 +302,8 @@
       <version>3.228.0</version>
       <version>3.229.0</version>
       <version>3.230.0</version>
+      <version>3.231.0</version>
     </versions>
-    <lastUpdated>20261229035655</lastUpdated>
+    <lastUpdated>20261229105245</lastUpdated>
   </versioning>
 </metadata>
