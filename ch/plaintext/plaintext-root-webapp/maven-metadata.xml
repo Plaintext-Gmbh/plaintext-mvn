@@ -3,7 +3,7 @@
   <groupId>ch.plaintext</groupId>
   <artifactId>plaintext-root-webapp</artifactId>
   <versioning>
-    <release>3.257.0</release>
+    <release>3.258.0</release>
     <versions>
       <version>1.495.0</version>
       <version>1.497.0</version>
@@ -328,7 +328,8 @@
       <version>3.255.0</version>
       <version>3.256.0</version>
       <version>3.257.0</version>
+      <version>3.258.0</version>
     </versions>
-    <lastUpdated>20270101073821</lastUpdated>
+    <lastUpdated>20270101083846</lastUpdated>
   </versioning>
 </metadata>
